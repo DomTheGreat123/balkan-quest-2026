@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Balkan Quest 2026",
+  "short_name": "Balkan Quest",
+  "description": "Road-trip spre Peroj pentru doi oameni și doi căței",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8e8",
+  "theme_color": "#087f8c",
+  "lang": "ro",
+  "orientation": "portrait"
+}
